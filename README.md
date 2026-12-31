@@ -59,7 +59,12 @@ dsh plugin --profile web add link:/path/to/dsh-input-history
 
 （npm 发版不再发布 `cordis` 名义的 vendored 包），本插件已迁移（peer 声明 `@deepseek-ai/cordis: ^4.0.1-rc.1`，npm rc.5 基线上为 `4.0.1-rc.4`），纯 `npm install` 不再报 ERESOLVE。
 
+### dsh-v0.4.0-rc.1 兼容要点（v0.1.36）
+
+- 声明支持 dsh-v0.4.0-rc.1（2026-12-31 实机验证：rc.1 上本插件 active 零适配；rc.1 相对 alpha.2 仅新增 LLM 类型映射声明位置一项类型检查面变更，不触及本插件使用的 `conversation.input.*` 插槽与 `inputTriggers` 服务）。
+
 ### dsh-v0.4.0-alpha.2 兼容要点（v0.1.36）
+
 
 - 声明支持 dsh-v0.4.0-alpha.2（2026-12-26 实机验证：alpha.2 上本插件 active 零适配；0.4.0 的 Agent / Cordis / Workspace / Forge / 输入触发器等迁移面均不触及本插件使用的 `conversation.input.*` 插槽与 `inputTriggers` 服务）。
 
